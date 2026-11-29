@@ -3,26 +3,29 @@ import './styling/ExperienceSection.css'
 import './styling/layout.css'
 
 const experiences = [
-  // {
-  //   role: 'Full Stack Developer Intern',
-  //   company: 'TextNow',
-  //   dates: 'Starting September 2027',
-  //   summary:
-  //     'I am joinging TextNow as a Full Stack Developer Intern in September, helping democratize cellular communication for the masses.',
-  //   proof: [],
-  //   tags: ['Ruby on Rails', 'Ruby'],
-  // },
   {
-    role: 'Software Engineering Intern',
+    role: 'AI Software Developer Co\u2011op',
+    company: 'TextNow',
+    dates: 'Sept 2026 – Present',
+    summary: '',
+    proof: [
+      'Unified our OpenClaw agent and internal tools hub to improve accessibility and integration as a cross-platform desktop application built in Rust.',
+      'Made data engine configuration accessible to non-engineers by creating an admin panel that required coordinating changes with 4 teams.',
+      'Created a custom agent coding harness written in Go that automatically manages personal context, shows semantic diffs, and provides a single inbox for your tasks across all your apps.',
+    ],
+    tags: ['Rust', 'Go', 'OpenClaw', 'Ruby on Rails', 'Context Management', 'Integrations'],
+  },
+  {
+    role: 'Software Engineering Co\u2011op',
     company: 'SPS Commerce',
     dates: 'May 2026 – Aug 2026',
     summary: '',
     proof: [
-      'Implemented the entire feature lifecycle for a multi-pipeline deployment assistant Slack app integrating Jira and Azure DevOps, from the planning phase through completion, then defined a roadmap for future iterations.',
-      'Refactored to standardize caching of auth credentials platform-wide to use Redis and encryption by default.',
-      'Cut support time by 65% through a support agent built on AWS Bedrock, LangChain, and a custom context management solution.',
-      'Extended the support agent with custom MCP Tools, enhancing data access for customers and developers.',
+      'Shipped a multi-pipeline deployment assistant for Slack that 7 engineers use daily and scoped its V2. It coordinates Jira and Azure DevOps actions to simplify deployments.',
+      'Cut support time by 60% through an agent built on AWS Bedrock, LangChain, and a custom context management solution.',
       'Created a reusable library for 11 existing and future services by refactoring a mono-repo into distinct modules.',
+      'Refactored to standardize caching of auth credentials platform-wide to use Redis and encryption by default.',
+      'Extended the support agent with custom MCP Tools, enhancing data access for customers and developers.',
     ],
     tags: ['Kotlin', 'MCP', 'Azure DevOps', 'Redis', 'AWS Bedrock', 'LangChain'],
   },
@@ -32,11 +35,11 @@ const experiences = [
     dates: '2025 – Present',
     summary: '',
     proof: [
-      'Founded a company to sell a custom SaaS solution to a wheelchair accessible transit company in the GTA.',
-      'Updated a paper and Excel-based system to an online workflow using Postgres that prevents data loss.',
+      'Founded a corporation to sell a custom SaaS solution to a wheelchair accessible transit company in the GTA.',
+      'Replaced a legacy fleet management system with an online workflow using Postgres that prevents data loss.',
+      'Secured client data by constructing workflows in compliance with the OWASP Top 10.',
       'Developed products to customer specifications through regular discussion about their business use case.',
       'Developing a multi-agent system using RAG for a schools to provide control and visibility into student learning.',
-      'Secured client data by constructing company systems in compliance with OWASP Top 10.',
     ],
     tags: ['SaaS', 'Product Design', 'Software Architecture', 'Full Stack Development', 'OWASP'],
   },

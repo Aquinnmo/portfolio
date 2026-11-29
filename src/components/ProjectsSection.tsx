@@ -57,7 +57,7 @@ function ProjectLinkIcon({ link }: { link: ProjectLink }) {
     return <img className="project-link-icon" src={pdfIcon} alt="" aria-hidden="true" />
   }
 
-  if (link.label.toLowerCase().includes('android')) {
+  if (link.label.toLowerCase().includes('download')) {
     return <DownloadIcon />
   }
 
@@ -69,30 +69,30 @@ const projects: Project[] = [
     name: 'Timber',
     icon: timberIcon,
     proof: [
-      'Currently submitting my mobile-first workout app to the iOS and the Android app stores.',
-      'Architected my app around minimizing user interaction, having workouts auto-fill dynamically.',
+      'Created a mobile workout app with 35 monthly users published to the Google Play Store, with an iOS beta on TestFlight.',
+      'Minimized interactions by auto-filling and editing workouts dynamically, with opt-in AI and social features.',
+      'Shipped the companion WearOS app in 3 days that allows you to log your workouts with your phone locked.',
       'Made data portable and consent-gated: users have data export on demand, with AI and social features being exclusively opt-in.',
+      'Designed advanced analytics and a detailed exercise catalog using LLMs to show user progress heatmaps and help injury prevention.',
+      'Sets can be logged from the Lock Screen, Dynamic Island, or Android live notification.',
     ],
-    stack: ['React Native', 'Expo', 'Firebase', 'TypeScript', 'Cloudflare'],
+    stack: ['React Native', 'Expo', 'Firebase', 'Cloudflare', 'WearOS'],
     links: [
-      { label: 'Web Preview', href: 'https://pump.adam-montgomery.ca' },
-      {
-        label: 'Android APK',
-        href: 'https://expo.dev/accounts/aquinnmo/projects/pump-pal/builds/f3f89684-df21-4f9c-af2c-ad3c53cdbd48',
-      },
-      { label: 'Repository', href: 'https://github.com/Aquinnmo/pump-pal' },
+      { label: 'View website', href: 'https://timber-app.ca' },
+      { label: 'Download for Android', href: 'https://play.google.com/store/apps/details?id=com.aquinnmo.timber' },
+      { label: 'Download the iOS Beta', href: 'https://testflight.apple.com/join/6J2yMDA9' },
     ],
   },
   {
     name: 'Moneyball',
     icon: moneyballIcon,
     proof: [
-      'Simplified complex analytics from the official MLB and Statcast APIs to describe behaviours in plain English instead of overwhelming users with numerical KPIs they do not understand.',
-      'Originally built as a Jupyter Notebook then expanded into a self-hosted Spring Boot service.',
-      'Processed .csv files with 120+ fields with 500+ records for each game to evaluate at a pitch-by-pitch level.',
-      'A daily scheduled task collects season data, aggregating player and team overviews for expected leaderboards and standings.',
+      'Simplified complex analytics from the official MLB APIs to describe behaviours in plain English.',
+      'Processed .csv files with 120+ fields with 500+ records from each game to evaluate at a pitch-by-pitch level.',
+      'A daily CRON job collects season data, aggregating player and team overviews for expected standings.',
+      'A self-hosted Spring Boot service that is dockerized and uses a Cloudflare tunnel.',
     ],
-    stack: ['Kotlin', 'Spring Boot', 'Jupyter Notebook', 'React'],
+    stack: ['Kotlin', 'Spring Boot', 'React', 'Cloudflare'],
     links: [
       { label: 'View website', href: 'https://moneyball.adam-montgomery.ca' },
       { label: 'Frontend Repository', href: 'https://github.com/Aquinnmo/moneyball' },
@@ -133,7 +133,7 @@ const projects: Project[] = [
       'Supported both survey-based input and resume upload flows for feedback generation. We received 50+ responses in under an hour.',
       'Used Google Gemini to generate practical job-search feedback from user responses.',
     ],
-    stack: ['React', 'TypeScript', 'MongoDB', 'Node.js', 'Render', 'Vercel'],
+    stack: ['React', 'TypeScript', 'MongoDB', 'Node.js', 'Cloudflare', 'Vercel'],
     links: [
       { label: 'View website', href: 'https://cooked.adam-montgomery.ca' },
       { label: 'Repository', href: 'https://github.com/Aquinnmo/am-i-cooked' },
