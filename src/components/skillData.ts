@@ -10,23 +10,30 @@ import expoIcon from '../assets/portfolio/skills/expo_logo.svg'
 import firebaseIcon from '../assets/portfolio/skills/firebase_logo.svg'
 import geminiIcon from '../assets/portfolio/skills/gemini_logo.svg'
 import githubIcon from '../assets/portfolio/skills/github_logo.svg'
+import goIcon from '../assets/portfolio/skills/go_logo.svg'
 import javaIcon from '../assets/portfolio/skills/java_logo.svg'
 import jupyterIcon from '../assets/portfolio/skills/jupyter_logo.svg'
 import kotlinIcon from '../assets/portfolio/skills/kotlin_logo.svg'
 import kubernetesIcon from '../assets/portfolio/skills/kubernetes_logo.svg'
-import mcpServerIcon from '../assets/portfolio/skills/mcp_server.svg'
+import langchainIcon from '../assets/portfolio/skills/langchain_logo.svg'
+import mcpServerIcon from '../assets/portfolio/skills/mcp_server_logo.svg'
 import mongodbIcon from '../assets/portfolio/skills/mongodb_logo.svg'
 import nextIcon from '../assets/portfolio/skills/nextjs_logo.svg'
 import nodeIcon from '../assets/portfolio/skills/nodejs_logo.svg'
 import openaiIcon from '../assets/portfolio/skills/openai_logo.svg'
+import openclawIcon from '../assets/portfolio/skills/openclaw_logo.svg'
 import pythonIcon from '../assets/portfolio/skills/python_logo.svg'
+import railsIcon from '../assets/portfolio/skills/rails_logo.svg'
 import reactIcon from '../assets/portfolio/skills/react_logo.svg'
 import redisIcon from '../assets/portfolio/skills/redis_logo.svg'
 import renderIcon from '../assets/portfolio/skills/render_logo.svg'
+import rubyIcon from '../assets/portfolio/skills/ruby_logo.svg'
+import rustIcon from '../assets/portfolio/skills/rust_logo.svg'
 import springBootIcon from '../assets/portfolio/skills/spring_boot_logo.svg'
 import supabaseIcon from '../assets/portfolio/skills/supabase_logo.svg'
 import typescriptIcon from '../assets/portfolio/skills/typescript_logo.svg'
 import vercelIcon from '../assets/portfolio/skills/vercel_logo.svg'
+import wearOsIcon from '../assets/portfolio/skills/wearos_logo.svg'
 import azureDevOpsIcon from '../assets/portfolio/skills/ado_logo.svg'
 import postgresIcon from '../assets/portfolio/skills/postgres_logo.svg'
 import sumoLogicIcon from '../assets/portfolio/skills/sumologic_logo.svg'
@@ -57,6 +64,9 @@ export type SkillBubble = {
 export const skillBubbles: SkillBubble[] = [
   { name: 'Kotlin', group: 'languages', icon: { kind: 'asset', src: kotlinIcon }, color: '#B125EA' },
   { name: 'TypeScript', group: 'languages', icon: { kind: 'asset', src: typescriptIcon }, color: '#3178c6' },
+  { name: 'Rust', group: 'languages', icon: { kind: 'asset', src: rustIcon }, color: '#dea584', invertInDarkMode: true },
+  { name: 'Go', group: 'languages', icon: { kind: 'asset', src: goIcon }, color: '#00add8' },
+  { name: 'Ruby', group: 'languages', icon: { kind: 'asset', src: rubyIcon }, color: '#cc342d' },
   { name: 'Python', group: 'languages', icon: { kind: 'asset', src: pythonIcon }, color: '#ffd43b' },
   { name: 'Java', group: 'languages', icon: { kind: 'asset', src: javaIcon }, color: '#e76f00' },
   { name: 'C', group: 'languages', icon: { kind: 'asset', src: cIcon }, color: '#659ad2' },
@@ -79,9 +89,11 @@ export const skillBubbles: SkillBubble[] = [
 
   { name: 'React', group: 'frameworks', icon: { kind: 'asset', src: reactIcon }, color: '#61dafb' },
   { name: 'Spring Boot', group: 'frameworks', icon: { kind: 'asset', src: springBootIcon }, color: '#6DB33F' },
-  { name: 'Next.js', group: 'frameworks', icon: { kind: 'asset', src: nextIcon }, color: '#f3fbff', invertInDarkMode: true },
-  { name: 'React Native', group: 'frameworks', icon: { kind: 'asset', src: reactIcon }, color: '#f3fbff', monochrome: true },
   { name: 'Expo', group: 'frameworks', icon: { kind: 'asset', src: expoIcon }, color: '#f3fbff', invertInDarkMode: true },
+  { name: 'React Native', group: 'frameworks', icon: { kind: 'asset', src: reactIcon }, color: '#f3fbff', monochrome: true },
+  { name: 'Ruby on Rails', group: 'frameworks', icon: { kind: 'asset', src: railsIcon }, color: '#cc0000' },
+  { name: 'WearOS', group: 'frameworks', icon: { kind: 'asset', src: wearOsIcon }, color: '#00a94b' },
+  { name: 'Next.js', group: 'frameworks', icon: { kind: 'asset', src: nextIcon }, color: '#f3fbff', invertInDarkMode: true },
   { name: 'Node.js', group: 'frameworks', icon: { kind: 'asset', src: nodeIcon }, color: '#5fa04e', invertInDarkMode: true },
   { name: 'Jupyter Notebooks', group: 'frameworks', icon: { kind: 'asset', src: jupyterIcon }, color: '#F37626', invertInDarkMode: true },
   { name: 'Slack Bolt', group: 'frameworks', icon: { kind: 'asset', src: slackIcon }, color: '#36C5F0' },
@@ -92,6 +104,8 @@ export const skillBubbles: SkillBubble[] = [
   { name: 'MCP Servers', group: 'ai', icon: { kind: 'asset', src: mcpServerIcon }, color: '#c5efff', invertInDarkMode: true },
   { name: 'Codex', group: 'ai', icon: { kind: 'asset', src: codexIcon }, color: '#f3fbff', invertInDarkMode: true },
   { name: 'Gemini API', group: 'ai', icon: { kind: 'asset', src: geminiIcon }, color: '#8ab4f8' },
+  { name: 'OpenClaw', group: 'ai', icon: { kind: 'asset', src: openclawIcon }, color: '#ff4d4d' },
+  { name: 'LangChain', group: 'ai', icon: { kind: 'asset', src: langchainIcon }, color: '#7fc8ff' },
 ]
 
 export const skillBubbleByName = new Map<string, SkillBubble>(

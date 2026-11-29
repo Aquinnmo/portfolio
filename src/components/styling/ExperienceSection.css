@@ -1,5 +1,5 @@
 .experience-section {
-  --experience-card-count: 3;
+  --experience-card-count: 4;
   --experience-scroll-segment: 100svh;
   --experience-track-height: calc(var(--experience-card-count) * var(--experience-scroll-segment));
   padding: 0;
