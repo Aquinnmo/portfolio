@@ -1,8 +1,11 @@
 {
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/projects", "destination": "/", "permanent": true },
+    { "source": "/experience", "destination": "/", "permanent": true },
+    { "source": "/interests", "destination": "/", "permanent": true }
+  ],
   "rewrites": [
-    {
-      "source": "/(.*)",
-      "destination": "/"
-    }
+    { "source": "/foundry", "destination": "/" }
   ]
 }

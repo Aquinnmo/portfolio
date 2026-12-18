@@ -8,6 +8,7 @@ import { PortfolioPage } from './components/PortfolioPage'
 import { FoundryFooter } from './components/FoundryFooter'
 import { SiteFooter } from './components/SiteFooter'
 import { ThemeToggle } from './components/ThemeToggle'
+import { applyRouteSeo } from './seo'
 import './styling/App.css'
 
 type AppRoute = 'portfolio' | 'foundry'
@@ -90,6 +91,10 @@ function App() {
   }, [transitionToRoute])
 
   useEffect(() => clearTransitionTimeouts, [clearTransitionTimeouts])
+
+  useEffect(() => {
+    applyRouteSeo(route)
+  }, [route])
 
   return (
     <div className="site-shell" data-route={route} data-transition-phase={transitionPhase}>
