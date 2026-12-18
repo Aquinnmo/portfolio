@@ -9,7 +9,8 @@ Use this file as the first stop for repo orientation.
 - Global tokens/base CSS: `src/index.css`.
 - Main visual/layout CSS: split across `src/components/**/*.css` and `src/components/_shared/*.css`; `src/App.css` is reserved for the App shell/route-transition styles only.
 - Components: `src/components/`.
-- Public crawler/AI files: `public/robots.txt` and `public/llms.txt`.
+- Public crawler/AI files: `public/robots.txt`, `public/sitemap.xml`, `public/llms.txt`, `public/404.html`.
+- Per-route head tags (title, description, canonical, Open Graph): `src/seo.ts`.
 - Vercel config: `vercel.json`.
 
 ## Documentation Map
@@ -21,6 +22,7 @@ Use this file as the first stop for repo orientation.
 - Content extraction and resume-synced bullets: `docs/redesign/content-extraction.md`.
 - Open questions/known unresolved decisions: `docs/redesign/open-questions.md`.
 - Legacy site retrieval index: `legacy/LEGACY_SITE_INDEX.md`.
+- SEO setup, routes and status codes: `docs/seo.md`.
 
 ## Styling Conventions
 
